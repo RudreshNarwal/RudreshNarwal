@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="banner.svg" alt="Rudresh Narwal: Principal AI Architect, Co-Founder @ Rhobots AI" width="100%">
+  <img src="banner.svg" alt="Rudresh Narwal: Principal AI Engineer, Co-Founder @ Rhobots AI" width="100%">
 </p>
 
 ### 🎮 Player card
 
 | | |
 |---|---|
-| **Class** | Principal AI Architect, building agents that ship to production |
+| **Class** | Principal AI Engineer, building agents that ship to production |
 | **Guild** | Co-Founder @ [Rhobots AI](https://github.com/rhobots-ai), enterprise AI delivery |
 | **Level** | 8 years across FinTech, InsureTech and PropTech (ex ProgCap, Toffee Insurance, Housr) |
 | **Base** | Gurugram, India |
@@ -15,6 +15,7 @@
 
 | Quest | What it is | Role |
 |---|---|---|
+| [**Rerun**](https://github.com/rerun-build/rerun) | Open-source AI coworkers that run a team's recurring work, with memory, skills, browser access and approval gates. Self-hostable | Contributor: agent engine, web search, chat and UI |
 | [**Zwiim**](https://github.com/zwiim/zwiim) | Mac app for running coding agents | Contributor: on-device voice dictation ([#39](https://github.com/zwiim/zwiim/pull/39)) |
 | [**TableIQ**](https://github.com/Table-IQ) | Free, open-source database client for Mac, optional AI with your own key ([site](https://tableiq.ideolyst.com/)) | Builder |
 | [**Relay**](https://github.com/Ideolyst/relay) | Open-source Loom alternative: self-hosted video workspace with a native macOS recorder ([site](https://relay.ideolyst.com)) | Builder |
@@ -22,7 +23,8 @@
 
 ### 🌳 Skill tree
 
-**Agents & AI:** LLM agents, RAG, document AI, self-hosted open models<br>
+**Agents & AI:** LLM agents, MCP, LangGraph, browser agents, RAG, document AI, self-hosted open models<br>
+**Evals & observability:** golden-set evals, LLM-as-judge, tracing, cost and latency tuning<br>
 **Backend:** Python, Django, Node.js, TypeScript, Rust<br>
 **Infra:** AWS, Docker, Kubernetes, microservices
 
