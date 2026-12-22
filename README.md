@@ -15,9 +15,9 @@
 
 | Quest | What it is | Role |
 |---|---|---|
+| [**Gridbolt**](https://github.com/gridbolt/gridbolt) | Fast, MIT Rust + Apache Arrow workbench for 43 databases with a fail-closed AI-agent MCP firewall — macOS, Windows & Linux ([site](https://gridbolt.github.io/gridbolt/), [mcp-guard-bench](https://github.com/gridbolt/mcp-guard-bench)) | Creator |
 | [**Rerun**](https://github.com/rerun-build/rerun) | Open-source AI coworkers that run a team's recurring work, with memory, skills, browser access and approval gates. Self-hostable | Contributor: agent engine, web search, chat and UI |
 | [**Zwiim**](https://github.com/zwiim/zwiim) | Mac app for running coding agents | Contributor: on-device voice dictation ([#39](https://github.com/zwiim/zwiim/pull/39)) |
-| [**TableIQ**](https://github.com/Table-IQ) | Free, open-source database client for Mac, optional AI with your own key ([site](https://tableiq.ideolyst.com/)) | Builder |
 | [**Relay**](https://github.com/Ideolyst/relay) | Open-source Loom alternative: self-hosted video workspace with a native macOS recorder ([site](https://relay.ideolyst.com)) | Builder |
 | [**Provenship**](https://github.com/RudreshNarwal/provenship) | Hand Claude Code one requirement, get back a PR with proof | Creator |
 
